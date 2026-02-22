@@ -1,0 +1,38 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #1a1a1a;
+  }
+  
+  .dashboard-container {
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .dashboard-card {
+    background: #282828;
+    padding: 50px;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+    width: 400px;
+  }
+  
+  .dashboard-card h1 {
+    margin-bottom: 20px;
+  }
+  
+  .dashboard-card button {
+    padding: 12px 20px;
+    background: #ffa116;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  .dashboard-card button:hover {
+    background: #ff8f00;
+  }
